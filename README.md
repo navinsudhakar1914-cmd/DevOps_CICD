@@ -1,1 +1,1 @@
-Virat Kohli is King Of Cricket
+Virat Kohli is The King Of Cricket
